@@ -22,7 +22,7 @@
 
 5.	Requisitos Funcionais
 
-6.	Requisitos Não Funconais
+6.	Requisitos Não Funcionais
 
 7.	Regras de Negócio
 
