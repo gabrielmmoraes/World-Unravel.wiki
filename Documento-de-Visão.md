@@ -12,7 +12,7 @@
 
 >2.4	Resumo de Funcionalidades
 
->2.5	Lisença e Instalação
+>2.5	Licença e Instalação
 
 3.	Stakeholders e Usuários
 
