@@ -2,11 +2,11 @@
 
 1. ####  **Nome do caso de uso**
 
-   Caso de Uso “Perfil Público”
+   Caso de Uso “Privacidade de Mapa”
 
 2. #### **Resumo**
 
-   O usuário torna seu perfil público para que outros possam acompanhar.
+   O usuário torna seu mapa público/privado.
 
 3. #### **Atores**
 
@@ -19,8 +19,8 @@
    > 6.1. Básico
 
          1. Usuário acessa aplicativo
-         2. Usuário acessa  configurações de perfil.
-         3. Usuário seleciona a  opção de perfil público.
+         2. Usuário acessa configurações.
+         3. Usuário seleciona a opção de privacidade desejada para seu mapa.
          4. Aplicativo envia configuração para o servidor.
 
    >  6.2. Alternativo
@@ -105,7 +105,7 @@
 
 1. ####  **Nome do caso de uso**
 
-   Caso de Uso “Acompanhar Perfil”
+   Caso de Uso “Acompanhar Mapa de Outro Usuário”
 
 2. #### **Resumo**
 
