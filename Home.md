@@ -7,3 +7,4 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 * [[Documento de Caso de Uso|Documento-de-Caso-de-Uso]]
 
 * [[Reuniões|Reuniões]]
+* [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
