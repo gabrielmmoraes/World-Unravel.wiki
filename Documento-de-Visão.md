@@ -1,30 +1,36 @@
 1. #### **Introdução**
 
-   Projeto de criação de um aplicativo que almeja incentivar pessoas a explorarem lugares e  paisagens nunca antes vistas. Uma aplicação gamificada para exploração com GPS. Há uma mapa real do mundo inicialmente coberto por uma [nuvem](https://en.wikipedia.org/wiki/Fog_of_war). Assim que você explora o mundo real, o caminho no mapa vai sendo revelado, gerando pontos para o usuário e sua equipe.
+   Projeto de criação de um aplicativo que almeja incentivar pessoas a explorarem novos lugares e paisagens. Uma aplicação gamificada para exploração com GPS. Há um mapa real do mundo inicialmente coberto por uma [nuvem](https://en.wikipedia.org/wiki/Fog_of_war). Assim que você explora o mundo real, o caminho no mapa vai sendo revelado, gerando pontos para o usuário e sua equipe.
 
 2. #### **Visão Geral do Produto**
 
-   > ##### 2.1. Descrição do Problema
+   > ##### 2.1. Oportunidade de negócio
 
-   Pessoas que gostam de viajar e explorar o mundo e têm dificuldade de registrar suas realizações e compartilhar com outras pessoas. 
+   Tendo em vista o sucesso de alguns aplicativos como o Pokémon Go, que indiretamente incentivam os jogadores a sairem de casa, vemos como uma oportunidade a criação de um software que torne o ato de explorar novos lugares como sua principal forma de gamificação. Além disso, devido à grande presença de mídias sobre viagens em redes sociais, é possível que a aplicação tenha maior adesão no caso de incorporar elementos de redes sociais, como opção de compartilhar lugares que o usuário visitou com seus amigos, e poder postar fotos com a identificação de um ponto turístico presente no mapa da aplicação.
 
-   > ##### 2.2. Perspectiva de Produto
+   > ##### 2.2. Descrição do Problema
+
+   De forma geral as pessoas não tem um registro preciso de lugares em que elas já exploraram, no máximo lembram de pontos turísticos que já frequentaram, ou de lugares em que tiraram alguma foto que foi postada em uma rede social. Com isso existe uma dificuldade de quantificar o quanto a pessoa já explorou de forma a compartilhar com algum amigo, ou até mesmo de comparar com ele.
+   Pensando nisso o aplicativo visa registrar para o usuário de forma precisa os lugares em que ele já visitou de acordo com os registros de GPS enviados ao sistema e, de acordo com a área explorada, atribuir uma pontuação a fim de gamificar a aplicação.
+   Desta forma o aplicativo servirá como um mapa de regiões que a pessoa já explorou que também permite interação com outros usuários na forma de uma competição que poderá ser feita individualmente ou em grupo.
+
+   > ##### 2.3. Perspectiva de Produto
 
    O produto fará a agregação com o Google Maps, criando uma camada gráfica no topo do mapa.
 
-   > ##### 2.3.  Sumário das capacidades
+   > ##### 2.4.  Sumário das capacidades
 
    O aplicativo irá permitir que usuários registrem suas experiências de forma automática e lúdica. Permitirá também a troca de experiências com outras pessoas, além de explorar uma região juntamente com outros usuários.
 
-   > ##### 2.4. Licença e Instalação
+   > ##### 2.5. Licença e Instalação
 
    Livre e gratuita. Instalação será feita pela Play Store (loja de aplicativos de dispositivos Android).
 
 3. #### **Usuários**
 
-   Jovem Explorador - que gosta de viajar e compartilhar suas viagens;
-
-   Jovem Sonhador - que sonha em viajar e quer seguir pessoas.
+   * Usuário explorador - que gosta de viajar e conhecer novos lugares;
+   * Usuário que participa de redes sociais ativamente - gosta de compartilhar suas experiências com seus amigos pela internet e de conhecer novas pessoas.
+   * Usuário competitivo - que gosta de desafios e de competir com outras pessoas.
 
 4. #### **Requisitos Funcionais**
 
@@ -36,7 +42,7 @@
 
    O tamanho da área revelada será de acordo com a dificuldade escolhida pelo usuário.
 
-   Haverá um sistema de pontuação e um ranqueamento de usuários, criando uma  competição. 
+   Haverá um sistema de pontuação e um ranqueamento de usuários, criando uma competição.
 
    Pontos turísticos valem mais pontos.
 
