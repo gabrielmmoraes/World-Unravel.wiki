@@ -11,7 +11,9 @@
    > ##### 2.2. Descrição do Problema
 
    De forma geral as pessoas não tem um registro preciso de lugares em que elas já exploraram, no máximo lembram de pontos turísticos que já frequentaram, ou de lugares em que tiraram alguma foto que foi postada em uma rede social. Com isso existe uma dificuldade de quantificar o quanto a pessoa já explorou de forma a compartilhar com algum amigo, ou até mesmo de comparar com ele.
+   
    Pensando nisso o aplicativo visa registrar para o usuário de forma precisa os lugares em que ele já visitou de acordo com os registros de GPS enviados ao sistema e, de acordo com a área explorada, atribuir uma pontuação a fim de gamificar a aplicação.
+   
    Desta forma o aplicativo servirá como um mapa de regiões que a pessoa já explorou que também permite interação com outros usuários na forma de uma competição que poderá ser feita individualmente ou em grupo.
 
    > ##### 2.3. Perspectiva de Produto
