@@ -8,6 +8,8 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 
 * [[Diagrama de Classes|Diagrama-de-Classes]]
 
+* [[Modelo do Banco de Dados|Modelo-do-Banco-de-Dados]]
+
 * [[Reuniões|Reuniões]]
 
 * [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
