@@ -1,1 +1,1 @@
-![Diagrama de Classes World Unravel](https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Diagrama_classe/World_Unravel.png)
+![Diagrama de Classes World Unravel](https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Diagrama_classe/World_Unravel_Diagrama_Classe.png)
