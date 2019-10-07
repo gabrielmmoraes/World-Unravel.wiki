@@ -13,3 +13,5 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 * [[Reuniões|Reuniões]]
 
 * [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
+
+* [[Apresentações|Apresentações]]
