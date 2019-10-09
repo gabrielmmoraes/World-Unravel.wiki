@@ -15,3 +15,6 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 * [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
 
 * [[Apresentações|Apresentações]]
+
+
+* [[Tabela de Instanciação (iteração 2)|Tabela-de-Instanciação]]
