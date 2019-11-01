@@ -2,26 +2,23 @@ Bem vindo ao Wiki do World-Unravel!
 # Artefatos
 Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB.
 
-* [[Documento de Visão|Documento-de-Visão]]
-
-* [[Documento de Caso de Uso|Documento-de-Caso-de-Uso]]
-
-* [[Diagrama de Classes|Diagrama-de-Classes]]
-
-* [[Modelo do Banco de Dados|Modelo-do-Banco-de-Dados]]
-
-* [[Reuniões|Reuniões]]
-
-* [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
+* Documentos Iniciais:
+  * [[Documento de Visão|Documento-de-Visão]]
+  * [[Documento de Caso de Uso|Documento-de-Caso-de-Uso]]
+  * [[Diagrama de Classes|Diagrama-de-Classes]]
+  * [[Modelo do Banco de Dados|Modelo-do-Banco-de-Dados]]
+  * [[Reuniões|Reuniões]]
+  * [[Especificação|https://docs.google.com/document/d/175mwNoUXAUMFtdbuuStlWyzG0WZnW4jqXqsSfbOFC3M/edit?usp=sharing]]
 
 * [[Apresentações|Apresentações]]
 
-* [[Tabela de Instanciação (iteração 2)|Tabela-de-Instanciação]]
+* Instanciações:
+  * [[Tabela de Instanciação (iteração 2)|Tabela-de-Instanciação]]
 
-* [[Instalação|Instalação]]
+* Configurações:
+  * [[Instalação|Instalação]]
+  * [[Executar Sistemas|Executar-Sistemas]]
 
-* [[Executar Sistemas|Executar-Sistemas]]
-
-* [[Inspeção dos Casos de Uso|Inspeção-dos-casos-de-uso]]
-
-* [[Medição da Inspeção dos Casos de Uso|Medição-da-Inspeção-dos-Casos-de-Uso]]
+* Inspeções e Resultados:
+  * [[Inspeção dos Casos de Uso|Inspeção-dos-casos-de-uso]]
+  * [[Medição da Inspeção dos Casos de Uso|Medição-da-Inspeção-dos-Casos-de-Uso]]
