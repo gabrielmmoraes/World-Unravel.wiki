@@ -21,3 +21,7 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 * [[Instalação|Instalação]]
 
 * [[Executar Sistemas|Executar-Sistemas]]
+
+* [[Inspeção dos Casos de Uso|Inspeção-dos-casos-de-uso]]
+
+* [[Medição da Inspeção dos Casos de Uso|Medição-da-Inspeção-dos-Casos-de-Uso]]
