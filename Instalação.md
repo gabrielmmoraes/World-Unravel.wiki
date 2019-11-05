@@ -9,6 +9,8 @@
 
 # Frontend
 ## Requisitos:
+[Node.js](https://nodejs.org/en/download/)
+
 [Yarn](https://yarnpkg.com/lang/en/)
 
 [Angular CLI](https://cli.angular.io/)
