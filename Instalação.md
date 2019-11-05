@@ -10,6 +10,7 @@
 # Frontend
 ## Requisitos:
 [Yarn](https://yarnpkg.com/lang/en/)
+
 [Angular CLI](https://cli.angular.io/)
 ## Iniciando aplicação
 * Vá para o diretório `World-Unravel/Frontend`
