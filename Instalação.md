@@ -1,8 +1,18 @@
 # Backend
-## Requirements:
+## Requisitos:
 [.NET Core](https://dotnet.microsoft.com/download)`
-## Compilaton
-* Go to `repository-diretory/Backend`
-* Run the compilation code:
-  * For Windows: `dotnet.exe build --runtime win10-x64 --configuration Release`
-  * For Ubuntu 18.04 x64: `dotnet build --runtime ubuntu.18.04-x64 --configuration Release`
+## Iniciando aplicação
+* Vá para o diretório `World-Unravel/Backend`
+* Execute o comando abaixo:
+  * Para Windows: `dotnet.exe build --runtime win10-x64 --configuration Release`
+  * Para Ubuntu 18.04 x64: `dotnet build --runtime ubuntu.18.04-x64 --configuration Release`
+
+# Frontend
+## Requisitos:
+[Yarn](https://yarnpkg.com/lang/en/)
+[Angular CLI](https://cli.angular.io/)
+## Iniciando aplicação
+* Vá para o diretório `World-Unravel/Frontend`
+* Instale as dependências com o yarn: `yarn install`
+* Inicie a aplicação com o Angular CLI: `ng serve`
+  * Acesse a partir do localhost:4200
