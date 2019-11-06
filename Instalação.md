@@ -17,5 +17,6 @@
 ## Iniciando aplicação
 * Vá para o diretório `World-Unravel/Frontend`
 * Instale as dependências com o yarn: `yarn install`
+* Instalar a Interface de Linha de Comando (cli) do Angular: `yarn global add @angular/cli`
 * Inicie a aplicação com o Angular CLI: `ng serve`
   * Acesse a partir do localhost:4200
