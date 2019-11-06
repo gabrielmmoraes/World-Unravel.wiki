@@ -1,1 +1,2 @@
 * [[Apresentação 07/10/2019|https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Apresentacoes/07-10-2019.pdf]]
+* [[Apresentação 06/11/2019|https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Apresentacoes/06-11-2019.pdf]]
