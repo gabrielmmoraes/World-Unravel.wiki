@@ -4,7 +4,8 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 
 * Documentos Iniciais:
   * [[Documento de Visão|Documento-de-Visão]]
-  * [[Documento de Caso de Uso|Documento-de-Caso-de-Uso]]
+  * [[Documento de Casos de Uso|Documento-de-Caso-de-Uso]]
+  * [[Diagrama de Casos de Uso|Diagrama-de-casos-de-uso]]
   * [[Diagrama de Classes|Diagrama-de-Classes]]
   * [[Modelo do Banco de Dados|Modelo-do-Banco-de-Dados]]
   * [[Reuniões|Reuniões]]
