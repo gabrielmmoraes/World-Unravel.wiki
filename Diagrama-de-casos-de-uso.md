@@ -1,1 +1,1 @@
-![Diagrama de casos de uso](https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Diagrama_casos_uso/Diagrama%20de%20casos%20de%20uso.jpeg)
+![Diagrama de casos de uso](https://github.com/gabrielmmoraes/World-Unravel/blob/master/Documentacao/Diagrama_casos_uso/DiagramaCasosUso.jpeg)
