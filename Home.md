@@ -14,7 +14,7 @@ Esta seção apresenta os artefatos descritos pelo Processo de Software do SCRUB
 * [[Apresentações|Apresentações]]
 
 * Instanciações:
-  * [[Tabela de Instanciação Iteração 2|Tabela-de-Instanciação]]
+  * [[Tabela de Instanciação Iteração 2|Tabela-de-Instanciação-Iteração-2]]
   * [[Tabela de Instanciação Iteração 3|Tabela-de-Instanciação-Iteração-3]]
 
 * Configurações:
