@@ -23,3 +23,21 @@ AQU 7.O  produto  é  entregue  e  avaliado  em  relação  ao  acordado  e  os 
 AQU 8.O produto adquirido é incorporado ao projeto, caso pertinente.
 
 **Resultados Obtidos:**
+
+AQU 1 - 
+
+AQU 2 - 
+
+AQU 3 - 
+
+AQU 4 - 
+
+AQU 5 - 
+
+AQU 6 - 
+
+AQU 7 - 
+
+AQU 8 - 
+
+Legenda: NC - Não Conforme | C - Conforme
