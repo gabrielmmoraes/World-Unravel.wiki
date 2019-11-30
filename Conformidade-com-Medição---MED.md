@@ -21,3 +21,19 @@ MED 6.Os dados e os resultados das análises são armazenados;
 MED 7.Os   dados   e   os   resultados   das   análises   são   comunicados   aos interessados e são utilizados para apoiar decisões.
 
 **Resultados Obtidos:**
+
+MED 1 - NC
+
+MED 2 - NC
+
+MED 3 - NC
+
+MED 4 - NC
+
+MED 5 - NC
+
+MED 6 - NC
+
+MED 7 - NC
+
+**Legenda:** NC - Não Conforme | C - Conforme
