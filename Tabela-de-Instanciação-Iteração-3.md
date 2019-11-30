@@ -16,7 +16,7 @@
 | Integrate Increment              | split        | Integrar mapa                                       |
 | Integrate Increment              | split        | Integrar busca                                      |
 | Integrate Increment              | split        | Criar dados artificiais no backend para teste de api|
-| Integrate Increment              | split        | Criar classe e api para mapa, pontuacao, grupo,  no backend|
+| Integrate Increment              | split        | Criar classe e api para dificuldade e grupo, no backend|
 | Create Unit Test                 | rename       | Criar teste de unidade FrontEnd                     |
 | Run Unit Test                    | rename       | Testar unidade FrontEnd                             |
 | Update Production Site           | rename       | Atualizar site de produção                          |
