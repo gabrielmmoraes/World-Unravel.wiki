@@ -2,7 +2,7 @@
 
 **Propósito:**
 
-O  propósito  doprocesso  Aquisição  é  gerenciar  a  aquisição  de  produtos3que satisfaçam às necessidades expressas pelo adquirente.
+O  propósito  doprocesso  Aquisição  é  gerenciar  a  aquisição  de  produtos que satisfaçam às necessidades expressas pelo adquirente.
 
 **Resultados Esperados:**
 
@@ -24,20 +24,20 @@ AQU 8.O produto adquirido é incorporado ao projeto, caso pertinente.
 
 **Resultados Obtidos:**
 
-AQU 1 - 
+AQU 1 - NC
 
-AQU 2 - 
+AQU 2 - NC
 
-AQU 3 - 
+AQU 3 - NC
 
-AQU 4 - 
+AQU 4 - NC
 
-AQU 5 - 
+AQU 5 - NC
 
-AQU 6 - 
+AQU 6 - NC
 
-AQU 7 - 
+AQU 7 - NC
 
-AQU 8 - 
+AQU 8 - NC
 
 Legenda: NC - Não Conforme | C - Conforme
