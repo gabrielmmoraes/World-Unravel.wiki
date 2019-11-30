@@ -69,3 +69,15 @@ GPR 27.(A partir do nível B) O projeto é gerenciado usando técnicas estatíst
 GPR 28. (A partir do nível B) Questões que afetam os objetivos de qualidade e de  desempenho  do  processo  do  projeto  são  alvo  de  análise  de  causa raiz.
 
 **Resultados Obtidos:**
+
+GPR 1
+GPR 
+GPR
+GPR
+GPR
+GPR
+GPR
+GPR
+GPR
+
+Legenda: NC - Não Conforme | C - Conforme
