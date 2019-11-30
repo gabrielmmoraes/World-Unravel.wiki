@@ -19,11 +19,15 @@ GRE 5.Mudanças nos requisitos são gerenciadas ao longo do projeto.
 **Resultados Obtidos:**
 
 GRE 1 - C
+
 GRE 2 - C
+
 GRE 3 - C
+
 GRE 4 - C
+
 GRE 5 - C
 
 **Legenda:**
-NC - Não Conforme
+NC - Não Conforme | 
 C - Conforme
