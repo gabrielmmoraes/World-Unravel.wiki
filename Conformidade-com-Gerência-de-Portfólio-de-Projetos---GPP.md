@@ -2,7 +2,7 @@
 
 **Propósito:**
 
-O propósito do processo Gerência dePortfólio de Projetos é iniciar e manter projetos que  sejam  necessários,  suficientes  e  sustentáveis,  de  forma  a  atender  os  objetivos estratégicos da organização.Este processo compromete o investimento e os recursos organizacionais adequados e  estabelece a  autoridade  necessária  para  executar  os  projetos  selecionados.  Ele executa  a  qualificação  contínua  de  projetos  para  confirmar  que  eles  justificam  a continuidade dos investimentos, ou podem ser redirecionados para justificar.
+O propósito do processo Gerência de Portfólio de Projetos é iniciar e manter projetos que  sejam  necessários,  suficientes  e  sustentáveis,  de  forma  a  atender  os  objetivos estratégicos da organização.Este processo compromete o investimento e os recursos organizacionais adequados e  estabelece a  autoridade  necessária  para  executar  os  projetos  selecionados.  Ele executa  a  qualificação  contínua  de  projetos  para  confirmar  que  eles  justificam  a continuidade dos investimentos, ou podem ser redirecionados para justificar.
 
 **Resultados Esperados:**
 
@@ -23,3 +23,21 @@ GPP 7.Projetos  que  atendem  aosacordos  e  requisitos  que  levaram  à  sua a
 GPP 8.A  situação  do  portfólio  de  projetos  é  comunicada  para  as  partes interessadas,  com  periodicidade  definida  ou  quando  o  portfólio  for alterado.
 
 **Resultados Obtidos:**
+
+GPP 1 - NC
+
+GPP 2 - NC
+
+GPP 3 - NC
+
+GPP 4 - NC
+
+GPP 5 - NC
+
+GPP 6 - NC
+
+GPP 7 - NC
+
+GPP 8 - NC
+
+**Legenda:** NC - Não Conforme | C - Conforme
