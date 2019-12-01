@@ -2,7 +2,7 @@
 
 **Propósito:**
 
-O  propósito  do  processo  Gerência  de  Configuração  é  estabelecer  e  manter  a integridade  de  todos  os  produtos  de  trabalho  de  umprocesso  ou  projeto  e disponibilizá-los a todos os envolvidos.
+O  propósito  do  processo  Gerência  de  Configuração  é  estabelecer  e  manter  a integridade  de  todos  os  produtos  de  trabalho  de  um processo  ou  projeto  e disponibilizá-los a todos os envolvidos.
 
 **Resultados Esperados:**
 
@@ -21,3 +21,19 @@ GCO 6.O armazenamento, o manuseio e a liberação de itens de configuração e b
 GCO 7.Auditorias    de    configuração    são    realizadas    objetivamente    para assegurar   que   as baselinese   os   itens  de   configuração   estejam íntegros, completos e consistentes.
 
 **Resultados Obtidos:**
+
+GCO 1 - C
+
+GCO 2 - NC
+
+GCO 3 - NC
+
+GCO 4 - NC
+
+GCO 5 - NC
+
+GCO 6 - NC
+
+GCO 7 - NC
+
+**Legenda:** NC - Não Conforme | C - Conforme
